@@ -1,0 +1,1 @@
+NodeMVC framework uses Jade template to build his html output.
