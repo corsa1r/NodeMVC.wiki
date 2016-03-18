@@ -1,7 +1,7 @@
 This is how you can configure you routes
 
 ```js
-
+//app/configs/routes.js
 var RouteConfiguration = require('../../core/configuration/RouteConfiguration');
 var Router = new RouteConfiguration();
 
