@@ -19,6 +19,13 @@ var Router = new RouteConfiguration();
 Router.get('/', 'HomeController@index');
 
 /**
+* If you want to pass dynamic parameters this is the example
+* the name of the parameter is important, because if you want to get this parameter from $routeParams module,
+* you need to know the name of the parameter
+*/
+
+Router.get('/user/{id}', 'UsersController@index');
+/**
 * Supported methods are
 * - Router.get(path, controllerPattern)
 * - Router.post(path, controllerPattern)
@@ -30,5 +37,18 @@ Router.get('/', 'HomeController@index');
  * end
  */
 module.exports = Router;
+
+```
+
+```js
+//app/controllers/UsersController.js
+
+class UserController {
+    
+    index($routeParams) {
+        $routeParams.get('id');// => this is the id dynamic parameter defined in the routes
+        //If the url is /users/68 the value of the id will be "68"
+    }
+}
 
 ```
