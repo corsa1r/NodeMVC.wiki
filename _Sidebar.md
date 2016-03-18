@@ -1,7 +1,7 @@
 ## pages
 
 * modules
-    * $view
+    * [$view](modules/view)
     * $routeParams
     * $post
     * $get
